@@ -24,4 +24,4 @@ Motor          32
 DOUT           25  
 BCLK           27  
 LRC            26  
-GAIN           GND  
+ 
