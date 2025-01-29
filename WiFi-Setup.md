@@ -1,4 +1,3 @@
-# Wifi Setup  
 ZapEsp32 will create an Access Point after the initial flash to enable the setup of your wifi credentials (or if the wifi connection fails).  
 Look for a WiFi SSID of `zapesp32` in your WiFi network manager and connect to the AP using `zapesp32` as the password.  
 Once connected to the AP type `http://zapesp.local` into your browser to access the Web UI.  
