@@ -1,0 +1,7 @@
+From the ZapEsp32 Web UI, click the ZAPAROO menu item.  
+
+[PIC]
+
+You may configure a connection to either or both MiSTer & Steam Zaparoo services, or choose `Serial Only` if you wish to enable a direct connection via USB to a Zaparoo enabled device. 
+  
+For Zaparoo on MiSTer you may also choose to have the MiSTer return to its main menu when you remove a card/tag from the ZapEsp32.  
