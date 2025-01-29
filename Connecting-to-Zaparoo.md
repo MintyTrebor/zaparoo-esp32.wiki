@@ -1,4 +1,4 @@
-From the ZapEsp32 Web UI, click the ZAPAROO menu item.  
+From the ZapEsp32 Web UI, click the **`ZAPAROO`** menu item.  
 
 [PIC]
 
