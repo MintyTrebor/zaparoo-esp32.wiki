@@ -23,7 +23,7 @@ Example 3d printable cases are included in the project files
 # Optional Components
 ## Audio
 Max98357 I2S 3W Audio Module (2.5-5.5V)
-Speaker (4-8 Ohm) - [8 Ohm 15mmx24mm speaker is a good choice]  
+Speaker (4-8 Ohm) - [8 Ohm 15mmx24mm speaker is a good choice to use in the example cases]  
 
 ## Storage
 Micro SD SPI Storage Module (3.3-5V) + SD Card (Tested 8gb and 16gb cards)
