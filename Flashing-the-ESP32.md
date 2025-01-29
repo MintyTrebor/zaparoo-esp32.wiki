@@ -34,4 +34,4 @@
 
 You can now compile and upload the project to the ESP32.
 
-[NEXT - ZapEsp32 Configuration](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ZapEsp32-Configuration)
+[NEXT - WiFi Setup](https://github.com/MintyTrebor/zaparoo-esp32/wiki/WiFi-Setup)
