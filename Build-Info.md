@@ -1,5 +1,3 @@
-# Building the ZapEsp
-  
 ## ESP32 SOC
 ZapEsp is built around the ESP32 SOC platform, which is cheap & commonly available in many iterations and forms. We have tested ZapEsp with the following versions of the SOC:  
 * [ESP32](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32-Default-GPIO-Pins) (Version Tested ESP32 Wroom V1 USB-C)
