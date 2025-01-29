@@ -1,4 +1,4 @@
-* [Home](https://github.com/MintyTrebor/zaparoo-esp32/wiki)  
+[Home](https://github.com/MintyTrebor/zaparoo-esp32/wiki)  
   
 [Build Info](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Build-Info)
 * [ESP32 Default GPIO](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32-Default-GPIO-Pins)
