@@ -10,7 +10,7 @@ From this page you will be able to search for games, and set the Launch & Remove
   
 3. Select the game you wish to write to the card/tag from the drop down list of results (this list is limited to 250 items).  
   
-4. Check that the game will lauch correctly by clicking the **`Test Launch`** button. If it fails referr to the Zaparoo help wiki for more information.  
+4. Check that the game will lauch correctly by clicking the **`Test Launch`** button. If it fails referr to the Zaparoo help [wiki](https://wiki.zaparoo.org/) for more information.  
   
 5. Add file names for Launch & Remove events for this game, if left blank ZapEsp32 will use the default Launch & Remove sounds. You can access the file manager at any time by clicking the **`FILE MANAGER`** menu item. The file manager will open in a new tab/window to facilitate easy file name lookup and file management.  
   
