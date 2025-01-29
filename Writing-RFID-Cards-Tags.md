@@ -1,6 +1,8 @@
 From the ZapEsp32 Web UI, click the **`CREATE`** menu item.  
   
 From this page you will be able to search for games, and set the Launch & Remove event audio clip files for each Card/Tag you create.  The process is guided and the UI will tell you when to place your Card/Tag on/in the ZapEsp32 for writing. You should start by removing all cards/tags currently on/in the ZapEsp32.  
+  
+![Create Tag](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/WebUI_Create.png)
 
 1. Select the **Source** device you wish to create Cards/Tags for. If you have added more games since you last created cards/tags, or this is the first time you are creating cards/tags for this **Source**, you should click the **`Update Zap DB`** button. You will get progression notifications as the DB is updated by the Zaparoo service.  
   
