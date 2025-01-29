@@ -24,7 +24,8 @@
 * [MFRC522](https://github.com/MintyTrebor/rfid)  
   
 ## Download the Project & Prepare to Flash
-1. Clone/Download this repository and extract all the files into a folder of your choice. Open `<your folder>/ZaparooEsp32/ZaparooEsp32.ino` in Arunido Studio.  
+1. Clone/Download this repository and extract all the files into a folder of your choice.  
+  Open `<your folder>/ZaparooEsp32/ZaparooEsp32.ino` in Arunido Studio.  
 2. Edit the ZaparooEsp32.hpp file to set your RFID module type, & additional default GPIO Pin options.  
 3. Make sure your "Partition Scheme" under tools is set to "No OTA(2MB APP/xMB SPIFFS)". xMB will vary based on your board, but 2MB is common.  
 4. [Optional] If you are planning to use a battery to power the ESP32, it might help to extend battery life by decreasing the CPU frequency under tools. If using the audio configuration, you need a min cpu of 160mhz.  
