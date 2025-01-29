@@ -6,7 +6,7 @@ ZapEsp is built around the ESP32 SOC platform, which is cheap & commonly availab
 * [ESP32-S3](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32%E2%80%90S3-Default-GPIO-Pins) (Version Tested ESP32-S3 Wroom N16R8)
 * [ESP32-S2 Mini](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32%E2%80%90S2-Mini) Mini (Works - But not recommended due to poor wifi performance)
 
-Each ESP version uses different GPIO pins to connect to the other component modules used in the project. We recommend you use the default pins for the SOC type you are using. Changing the default pins will require you to alter the base code. Follow the links above to see example default GPIO pins for the ESP32 devices above.  
+Each ESP version uses different GPIO pins to connect to the other component modules used in the project. We recommend you use the default pins for the SOC type you are using. Using pins other thean the default pins for your ESP32 version will require you to alter the base code. Referr to your board manufacturers instructions to establish your ESP32 version's default pins for SPI & I2C. Follow the links above to see example default GPIO pins for the ESP32 devices above.  
   
 ## RFID Module  
 Two RFID modules are supported:
