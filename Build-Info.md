@@ -16,7 +16,7 @@ The PN532 RFID module is preferred as the RC522 module prevents the use of a SDC
 ## Case  
 * Example 3d printable cases are included in the project files
   
-  
+![Simple Case](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/ZapEsp32_SimpleCase.png)  ![Case Insides](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/ZapEsp32_SimpleCase_Inside.png)
   
 # Optional Components
 ## Audio
