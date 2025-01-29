@@ -2,9 +2,9 @@
   
 ## ESP32 SOC
 ZapEsp is built around the ESP32 SOC platform, which is cheap & commonly available in many iterations and forms. We have tested ZapEsp with the following versions of the SOC:  
-* ESP32 (Version Tested ESP32 Wroom V1 USB-C)
-* ESP32-S3 (Version Tested ESP32-S3 Wroom N16R8)
-* ESP32-S2 Mini (Works - But not recommended due to poor wifi performance)
+* [ESP32](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32-Default-GPIO-Pins) (Version Tested ESP32 Wroom V1 USB-C)
+* [ESP32-S3](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32%E2%80%90S3-Default-GPIO-Pins) (Version Tested ESP32-S3 Wroom N16R8)
+* [ESP32-S2 Mini](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32%E2%80%90S2-Mini) Mini (Works - But not recommended due to poor wifi performance)
 
 Each version uses different GPIO pins to connect to the other component modules used in the project. We recommend you use the default pins for the SOC type you are using. Changing the default pins will require you to alter the base code. Follow the links above to see the default GPIO pins used in the project.  
   
