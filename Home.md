@@ -1,6 +1,6 @@
 # ZapEsp32
 
-The goal of this project is to launch games via the [Zaparoo Service](https://wiki.zaparoo.org/Main_Page) on Mister/Steam over Wifi. It also supports launching games via [Simple Serial](https://wiki.zaparoo.org/Reader_Drivers#Simple_Serial).
+The goal of this project is to launch games via the [Zaparoo Service](https://wiki.zaparoo.org/Main_Page) on Mister/Steam over Wifi, with additional audio & rumble features. It also supports launching games via [Simple Serial](https://wiki.zaparoo.org/Reader_Drivers#Simple_Serial).
 
 ## Features:  
 - Supports Universal launching for both MiSTer and Steam
