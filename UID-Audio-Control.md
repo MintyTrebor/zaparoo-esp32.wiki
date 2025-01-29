@@ -4,4 +4,4 @@ UID Audio control allows you to set audio clips for read only RFID Tags or NFC d
 
 [PIC]  
   
-_**NOTE**_: You must change to a different UI page from the Menu, or click Reset & Reload in the bottom left to change ZapEsP32 back into default operating mode when finished. 
+_**NOTE**_: You must change to a different UI page from the Menu, or click Reset & Reload in the bottom left to change ZapEsp32 back into normal operating mode when finished. 
