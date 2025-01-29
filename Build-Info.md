@@ -1,0 +1,38 @@
+# Building the ZapEsp
+  
+## ESP32 SOC
+ZapEsp is built around the ESP32 SOC platform, which is cheap & commonly available in many iterations and forms. We have tested ZapEsp with the following versions of the SOC:  
+* ESP32 (Version Tested ESP32 Wroom V1 USB-C)
+* ESP32-S3 (Version Tested ESP32-S3 Wroom N16R8)
+* ESP32-S2 Mini (Works - But not recommended due to poor wifi performance)
+
+Each version uses different GPIO pins to connect to the other component modules used in the project. We recommend you use the default pins for the SOC type you are using. Changing the default pins will require you to alter the base code. Follow the links above to see the default GPIO pins used in the project.  
+  
+## RFID Module  
+Two RFID modules are supported:
+* PN532 (Recommended)
+* RC522  
+  
+The PN532 RFID module is preferred as the RC522 module prevents the use of a SDCard module. Without an SDCard module you will only have a tiny amount of storage space to hold audio files, preventing the use of game specific audio clips. If you do not intend to include audio in your build then the RC522 is an acceptable choice.  
+  
+## Case  
+Example 3d printable cases are included in the project files
+  
+  
+  
+# Optional Components
+## Audio
+Max98357 I2S 3W Audio Module (2.5-5.5V)
+Speaker (4-8 Ohm) - [8 Ohm 15mmx24mm speaker is a good choice]  
+
+## Storage
+Micro SD SPI Storage Module (3.3-5V) + SD Card (Tested 8gb and 16gb cards)
+
+## LED's
+3 x 2-Pin (3.3v) LED's each a different colour
+3 x 220ohm resistors
+
+## Vibration/Rumble Motor
+DC (1.5-5V) Vibrating Motor - Note: You will need to build a driving circuit to control the motor
+
+
