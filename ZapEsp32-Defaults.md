@@ -1,6 +1,6 @@
 From the ZapEsp32 Web UI, click the **`DEFAULTS`** menu item.
 
-![Defaults Config](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/WebUI_ESP32Config.png)  
+![Defaults Config](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/WebUI_Defaults.png)  
   
 If you have enabled Rumble Motor in ESP config you can choose which events ZapEsp32 will activate the motor for.  
   
