@@ -31,6 +31,6 @@ The PN532 RFID module is preferred as the RC522 module prevents the use of a SDC
 * 3 x 220ohm resistors
 
 ## Vibration/Rumble Motor
-* DC (1.5-5V) Vibrating Motor - Note: You will need to build a driving circuit to control the motor
+* DC (1.5-5V) Vibrating Motor - Note: You will need to build a driving circuit to control the motor ([example guide](https://www.instructables.com/How-to-drive-a-DC-Motor-with-Transistor-Arduino-Tu/))
 
 
