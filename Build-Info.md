@@ -22,7 +22,7 @@ Example 3d printable cases are included in the project files
   
 # Optional Components
 ## Audio
-Max98357 I2S 3W Audio Module (2.5-5.5V)
+Max98357 I2S 3W Audio Module (2.5-5.5V)  
 Speaker (4-8 Ohm) - [8 Ohm 15mmx24mm speaker is a good choice to use in the example 3d Printed Cases]  
 
 ## Storage
