@@ -1,0 +1,18 @@
+* [Home](https://github.com/MintyTrebor/zaparoo-esp32/wiki)  
+  
+[Build Info](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Build-Info)
+* [ESP32 Default GPIO](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32-Default-GPIO-Pins)
+* [ESP32-S3 Default GPIO](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32%E2%80%90S3-Default-GPIO-Pins)
+* [ESP32-S2 Mini Default GPIO](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ESP32%E2%80%90S2-Mini-Default-GPIO-Pins)
+  
+[Flashing ESP32](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Flashing-the-ESP32)
+* [Arduino Studio Setup](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Arduino-Studio-Setup)
+  
+[Setup WiFi](https://github.com/MintyTrebor/zaparoo-esp32/wiki/WiFi-Setup)
+  
+WEB UI  
+* [ZapEsp32 Config](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ZapEsp32-Configuration)
+* [ZapEsp32 Defaults](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ZapEsp32-Defaults)
+* [Connecting To Zaparoo](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Connecting-to-Zaparoo)
+* [UID Audio Control](https://github.com/MintyTrebor/zaparoo-esp32/wiki/UID-Audio-Control)
+* [Writing RFID Cards/Tags](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Writing-RFID-Cards-Tags)
