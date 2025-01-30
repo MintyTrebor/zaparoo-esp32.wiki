@@ -4,7 +4,7 @@ From this page you will be able to search for games, and set the Launch & Remove
   
 ![Create Tag](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/WebUI_Create.png)
 
-1. Select the **Source** device you wish to create Cards/Tags for. If you have added more games since you last created cards/tags, or this is the first time you are creating cards/tags for this **Source**, you should click the **`Update Zap DB`** button. You will get progression notifications as the DB is updated by the Zaparoo service.  
+1. Select the **Source** device you wish to create Cards/Tags for. If you have added more games since you last created cards/tags, or this is the first time you are creating cards/tags for this **Source**, you should click the **`Update Zap DB`** button. You will get progression & completion notifications as the DB is updated by the Zaparoo service.  
   
 2. Select the system(s) you wish to run a search against and enter the search query. Click Search to continue. (It may take a few seconds to process the search)   
   
