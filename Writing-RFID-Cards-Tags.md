@@ -14,4 +14,11 @@ From this page you will be able to search for games, and set the Launch & Remove
   
 5. Add file names for Launch & Remove events for this game, if left blank ZapEsp32 will use the default Launch & Remove sounds. You can access the file manager at any time by clicking the **`FILE MANAGER`** menu item. The file manager will open in a new tab/window to facilitate easy file name lookup and file management.  
   
-6. Click **`Write To Card`** and follow the on screen prompts to complete the process.
+6. Click **`Write To Card`** and follow the on screen prompts to complete the process.  
+  
+### Create Zaparoo Mapping  
+**Zaparoo** has an internal mapping database which allows the mapping of a read-only NFC Tag/Amiibo UID to a set of commands which will execute when the UID of the Tag is sent to Zaparoo. The **ZapEsp32** **`Create Zaparoo Mapping`** button enables the creation of a simple mapping in the **Zaparoo** mapping database to launch the selected game plus set launch and remove audio file paths for **ZapEsp32**.   
+  
+Click the **`Create Zaparoo Mapping`** button, and follow the on screen prompts.
+  
+_**Note:**_ If an existing Mapping DB entry already exists for the UID of the scanned Tag/Amiibo, it will be overwritten. Existing UID Audio file paths will be also be overwritten. 
