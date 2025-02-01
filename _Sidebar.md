@@ -15,5 +15,5 @@ WEB UI
 * [ZapEsp32 Defaults](https://github.com/MintyTrebor/zaparoo-esp32/wiki/ZapEsp32-Defaults)
 * [Connecting To Zaparoo](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Connecting-to-Zaparoo)
 * [UID Audio Control](https://github.com/MintyTrebor/zaparoo-esp32/wiki/UID-Audio-Control)
-* [Writing RFID Cards/Tags](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Writing-RFID-Cards-Tags)
+* [Creating RFID Cards/Tags & Mappings](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Writing-RFID-Cards-Tags)
 * [File Manager](https://github.com/MintyTrebor/zaparoo-esp32/wiki/File-Manager)
