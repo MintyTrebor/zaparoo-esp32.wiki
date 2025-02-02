@@ -4,4 +4,4 @@ If you find that your MP3 audio files take a long time to start playing, they pr
   - Channels: Mono
   - Sample Rate: 44100Hz
   - Bits per sample: 32  
-  - Bitrate: 128 kb/s
+  - Bitrate: 64 - 128 kb/s
