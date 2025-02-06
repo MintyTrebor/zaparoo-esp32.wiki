@@ -7,6 +7,7 @@
   
 [Flashing ESP32](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Flashing-the-ESP32)
 * [Arduino Studio Setup](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Arduino-Studio-Setup)
+* [Web Development Setup](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Web-Development-Setup)
   
 [Initial Connection to ZapEsp32 & Config WiFi](https://github.com/MintyTrebor/zaparoo-esp32/wiki/WiFi-Setup)  
 [Tips on Audio Files](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Tips-On-Audio-Files)  
