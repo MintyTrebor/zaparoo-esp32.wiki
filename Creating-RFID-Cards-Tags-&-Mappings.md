@@ -21,4 +21,9 @@ From this page you will be able to search for games, and set the Launch & Remove
   
 Click the **`Create Zaparoo Mapping`** button, and follow the on screen prompts.
   
-_**Note:**_ If an existing Mapping DB entry already exists for the UID of the scanned Tag/Amiibo, it will be overwritten. Existing UID Audio file paths will be also be overwritten. 
+_**Note:**_ If an existing Mapping DB entry already exists for the UID of the scanned Tag/Amiibo, it will be overwritten. Existing UID Audio file paths will be also be overwritten.   
+  
+## Manual Mode  
+Selecting Manual from source list, enables you to set the test for all three card/tag fields manually. The card writing process follows the same steps as above.  
+  
+![Create Manual Mode](https://github.com/MintyTrebor/zaparoo-esp32/blob/main/wikires/WebUI_Create_Manual.png)
