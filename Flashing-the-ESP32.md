@@ -7,9 +7,9 @@
 * ArduinoWebSockets (0.5.4)
 * ESP Async WebServer by ESP32Async (3.7.0) Note:**DO NOT** use ESPAsyncWebSerer by lacamera, which is a older fork
 * UUID (0.1.6)
+* ESPWebFileManager (2.1.0)
 
 ## These additional libraries will need to be downloaded and installed manually:  
-* [ESPWebFileManager](https://github.com/MintyTrebor/ESPWebFileManager) (latest)
 * [Zaparoo-esp32-launch-api](https://github.com/ZaparooProject/zaparoo-esp32-launch-api) (latest)
 * [AsyncTCP](https://github.com/ESP32Async/AsyncTCP) (1.1.4) Note: The one listed in the library manager is an older fork and will cause issues
 
