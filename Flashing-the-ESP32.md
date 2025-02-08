@@ -5,7 +5,7 @@
 * ArdunioJSON (7.3.0)
 * Preferences (2.1.0)
 * ArduinoWebSockets (0.5.4)
-* ESP Async WebServer by ESP32Async (3.7.0) Note:**DO NOT** use ESPAsyncWebSerer by lacamera, which is a older fork
+* ESP Async WebServer by ESP32Async (3.7.0) Note: **DO NOT** use ESPAsyncWebSerer by lacamera, which is a older fork
 * UUID (0.1.6)
 * ESPWebFileManager (2.1.0)
 
