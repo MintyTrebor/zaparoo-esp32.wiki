@@ -1,22 +1,18 @@
 ## If you haven't already got Arduino Studio setup and configured for ESP32's then follow these [steps](https://github.com/MintyTrebor/zaparoo-esp32/wiki/Arduino-Studio-Setup).  
 
 ## The following Libraries will need to be installed from within the Libraries Manager of Arduino Studio:  
-* ESP8266Audio  
-* ArdunioJSON
-* Arduino
-* Preferences
-* AsyncTCP
-* ArduinoWebSockets
-* SPI
-* LittleFS
-* AudioFileSourceLittleFS
-* AudioOutputI2S
-* AudioGeneratorMP3  
-* Wire (Note : Not needed if using RC522 RFID Module)
+* ESP8266Audio  (2.0.0)
+* ArdunioJSON (7.3.0)
+* Preferences (2.1.0)
+* ArduinoWebSockets (0.5.4)
+* ESP Async WebServer by ESP32Async (3.7.0) Note:**DO NOT** use ESPAsyncWebSerer by lacamera, which is a older fork
+* UUID (0.1.6)
 
 ## These additional libraries will need to be downloaded and installed manually:  
-* [ESPAsyncWebServer](https://github.com/MintyTrebor/ESPWebFileManager)
-* [Zaparoo-esp32-launch-api](https://github.com/ZaparooProject/zaparoo-esp32-launch-api)  
+* [ESPWebFileManager](https://github.com/MintyTrebor/ESPWebFileManager) (latest)
+* [Zaparoo-esp32-launch-api](https://github.com/ZaparooProject/zaparoo-esp32-launch-api) (latest)
+* [AsyncTCP](https://github.com/ESP32Async/AsyncTCP) (1.1.4) Note: The one listed in the library manager is an older fork and will cause issues
+
 ### PN532 Module Only:  
 * [PN532 & NDEF](https://github.com/MintyTrebor/PN532)  
 ### RC522 Module Only:  
